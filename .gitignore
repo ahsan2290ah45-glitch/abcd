@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Cache
+cache/
+.cache
+
+# Uploads
+uploads/
+public/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Session files
+.session
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build
+dist/
+build/
+out/
+
+# Temporary
+temp/
+tmp/

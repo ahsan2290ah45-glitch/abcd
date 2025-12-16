@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/geKQe4SvCRGsv5_5w-zea/_ssgManifest.js",
+    "static/geKQe4SvCRGsv5_5w-zea/_buildManifest.js"
+  ],
+  "rootMainFiles": []
+}
